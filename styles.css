@@ -1,0 +1,145 @@
+/* ========== Base ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #FFF8DC;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ========== Header ========== */
+header {
+  background: linear-gradient(135deg, #F4A460, #D2691E);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo h1 {
+  color: white;
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+/* ========== Hero ========== */
+.hero {
+  background:
+    linear-gradient(rgba(244,164,96,.8), rgba(210,105,30,.8)),
+    url('images/lampang2.jpg') center/cover;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+/* ========== About ========== */
+.about {
+  padding: 80px 0;
+  background-color: white;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.content-image img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.content-image img:hover {
+  transform: scale(1.05);
+}
+
+/* ========== Attractions ========== */
+.attractions {
+  padding: 80px 0;
+}
+
+.attraction-item {
+  display: flex;
+  gap: 50px;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  margin-bottom: 60px;
+  transition: transform 0.3s;
+}
+
+.attraction-item:hover {
+  transform: translateY(-5px);
+}
+
+.attraction-item.reverse {
+  flex-direction: row-reverse;
+}
+
+/* ========== Contact ========== */
+.contact-container {
+  display: flex;
+  gap: 50px;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+/* ========== Footer ========== */
+footer {
+  background: linear-gradient(135deg, #8B4513, #654321);
+  color: white;
+  padding: 50px 0 20px;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .content-wrapper,
+  .attraction-item,
+  .contact-container {
+    flex-direction: column;
+  }
+}
